@@ -1,6 +1,7 @@
 # Sorting Lab: Interactive Learning Simulator
 
-**Demo Video:** [Insert your video link here]
+**Demo Video:** Here is my demo video I couldn't keep it within 120 seconds but this one is 1 minute and 50 seconds: https://drive.google.com/file/d/1xu31tSySnVJb_480-Fpb__PElXrYFtk9/view?usp=sharing 
+This one I actually explained everything about my sim but its 2 minutes and 20 seconds: https://drive.google.com/file/d/1NGgGnlK8gEemPR69l17An0QyB5x4SWoB/view?usp=sharing 
 
 ## 1. Project Overview
 
